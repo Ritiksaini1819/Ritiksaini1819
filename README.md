@@ -44,7 +44,7 @@ Collaborative AI-powered recruitment and interview platform.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,python,java,js,ts,html,css,react,vite,nodejs,express,supabase,postgres,git,github,vscode,vercel&theme=light" />
+<img src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,vite,nodejs,express,supabase,postgres,git,github,vscode,vercel&theme=light" />
 
 </div>
 
